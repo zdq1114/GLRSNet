@@ -15,7 +15,7 @@ GLRSNet incorporates three major architectural designs:
 ## Architecture
 
 <p align="center">
-  <img src="./assets/architecture.png" width="100%">
+  <img src="./assets/framework.png" width="100%">
 </p>
 
 ## Repository Structure
