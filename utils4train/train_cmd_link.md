@@ -1,0 +1,1 @@
+nohup python train/train_hdnet.py > logs/train_hdnet.log 2>&1 &
